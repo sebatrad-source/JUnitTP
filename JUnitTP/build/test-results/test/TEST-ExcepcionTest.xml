@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ExcepcionTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-14T22:12:55" hostname="LAPTOP-H2698NIE" time="0.025">
+  <properties/>
+  <testcase name="TextoNulo()" classname="ExcepcionTest" time="0.025"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
